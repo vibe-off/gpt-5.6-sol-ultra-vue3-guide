@@ -1,0 +1,33 @@
+{
+  "name": "vue3-ai-learning-guide",
+  "version": "1.0.0",
+  "description": "面向大学生的 Vue 3、Web 基础、调试与 AI 协作中文学习指南",
+  "private": true,
+  "type": "module",
+  "packageManager": "npm@11.9.0",
+  "homepage": "https://vibe-off.github.io/gpt-5.6-sol-ultra-vue3-guide/",
+  "repository": "github:vibe-off/gpt-5.6-sol-ultra-vue3-guide",
+  "bugs": "https://github.com/vibe-off/gpt-5.6-sol-ultra-vue3-guide/issues",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs --host 127.0.0.1 --port 5173 --strictPort",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs --host 127.0.0.1 --port 4173 --strictPort",
+    "check:types": "vue-tsc --noEmit -p tsconfig.json",
+    "check:content": "node scripts/check-content.mjs",
+    "check:build": "node scripts/check-build.mjs",
+    "validate": "npm run check:types && npm run check:content && npm run build && npm run check:build"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.3",
+    "typescript": "5.9.3",
+    "vitepress": "1.6.4",
+    "vue": "3.5.40",
+    "vue-tsc": "3.3.7"
+  },
+  "overrides": {
+    "vite": "6.4.3"
+  }
+}

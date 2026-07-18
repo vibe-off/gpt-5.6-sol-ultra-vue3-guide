@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vibe-off.github.io/gpt-5.6-sol-ultra-vue3-guide/sitemap.xml
