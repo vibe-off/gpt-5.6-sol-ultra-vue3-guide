@@ -21,11 +21,11 @@
     "validate": "npm run check:types && npm run check:content && npm run build && npm run check:build"
   },
   "devDependencies": {
-    "@types/node": "24.13.3",
-    "typescript": "5.9.3",
+    "@types/node": "26.1.2",
+    "typescript": "7.0.2",
     "vitepress": "1.6.4",
-    "vue": "3.5.40",
-    "vue-tsc": "3.3.7"
+    "vue": "3.5.41",
+    "vue-tsc": "3.3.9"
   },
   "overrides": {
     "vite": "6.4.3"
